@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Minimum down payment on a price, using the 5% and 10% tiers and the 20% rule above 1,500,000",
+    "Insurance premium by loan-to-value tier, with the 0.20 point surcharge for 30-year amortization",
+    "Provincial sales tax on the premium for Ontario, Quebec and Saskatchewan, shown as cash at closing",
+    "Flags a down payment that is below the minimum and cannot be insured",
+    "Rates and tiers sit in one RATES object you can edit"
+  ],
+  "how": "Minimum down is `5% x first 500,000 + 10% x rest`, or 20% at 1,500,000 and up. Insurance applies above 80% loan-to-value: `premium = loan x tier rate`, where the tier rate is 0.60 to 4.00 percent, plus 0.20 for a 30-year amortization. Provincial sales tax on the premium is cash due at closing and is not added to the loan.",
+  "topics": ["cmhc", "mortgage-insurance", "canada", "down-payment"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cmhc-premium-calculator",
+  "version": "1.0.0",
+  "description": "Minimum down payment and mortgage default insurance premium for Canadian homes.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/cmhc-premium-calculator/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
